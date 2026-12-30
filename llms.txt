@@ -1,0 +1,10 @@
+# The memory cost of emitting a Dicke state
+
+> A centered walk on 2D vertices gives the exact conserving Dicke fidelity, which is exponentially small in n/D² where counting modulo D gives unrestricted order D/√n.
+
+- [Question and assumptions](README.md)
+- [Scientific argument](science/result.md) — When does limited memory become a path constraint?
+- [Learning route](learning/README.md) — How much charge crosses each cut?
+- [Related work](references/README.md)
+- [Reproduction](verification/README.md)
+- [Code](verification/check.py)
