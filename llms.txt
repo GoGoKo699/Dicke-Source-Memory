@@ -8,3 +8,9 @@
 - [Related work](references/README.md)
 - [Reproduction](verification/README.md)
 - [Code](verification/check.py)
+
+## How much memory buys near-perfect emission?
+
+[Result, assumptions and limitations](science/vanishing-error.md) · [Worked question](learning/README.md) · [Finite check](verification/check_vanishing_error.py)
+
+Give the source half as many persistent levels as qubits. Count the balanced strings removed at the lower barrier. Compare with the smallest squared Schmidt coefficient across the middle cut before adding one more memory level.
