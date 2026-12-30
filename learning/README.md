@@ -79,3 +79,9 @@ Follow the [construction and proof](../science/result.md), then compare the [fin
 **M30** · Compare exact symmetric representation with unrestricted approximate preparation.
 
 [Return to the result](../README.md)
+
+## How much memory buys near-perfect emission?
+
+Give the source half as many persistent levels as qubits. Count the balanced strings removed at the lower barrier. Compare with the smallest squared Schmidt coefficient across the middle cut before adding one more memory level.
+
+[Work through the argument](../science/vanishing-error.md) · [Check a finite case](../verification/check_vanishing_error.py)

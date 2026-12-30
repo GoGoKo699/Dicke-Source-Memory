@@ -8,6 +8,10 @@ An unrestricted source can count modulo D, putting several total excitation numb
 
 At n = 8 and D = 2 this gives 34/70 for the conserving source. The modulo-two source reaches 70/128.
 
+## How much memory buys near-perfect emission?
+
+Conserving and unrestricted sources require the same leading memory at vanishing infidelity. For a target error $`n^{-a}`$ with fixed $`a\gt0`$ both need asymptotically $`\sqrt{an\ln n/2}`$ levels. They differ sharply below the square-root memory scale. [Proof and example](science/vanishing-error.md)
+
 ## Explore the result
 
 [Model, proof and references](science/result.md) · [Learning route](learning/README.md) · [Verification script](verification/check.py)
